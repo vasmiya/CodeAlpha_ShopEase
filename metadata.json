@@ -1,0 +1,6 @@
+{
+  "name": "ShopEase",
+  "description": "ShopEase — Modern lifestyle, home, and everyday essentials e-commerce store with full cart, checkout, user profiles, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
